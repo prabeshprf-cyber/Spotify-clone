@@ -39,3 +39,30 @@ nav ul li {
     font-weight: bold;
     font-size: 1.3rem;
 }
+
+.container {
+    min-height: 75vh;
+}
+
+.bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    height: 130px;
+    background-color: black;
+    color: white;
+    flex-direction: column;
+}
+
+.icons {
+    margin-top: 14px;
+}
+
+.icons i {
+    cursor: pointer;
+}
+
+#myProgressBar {
+    width: 80vw;
+}
